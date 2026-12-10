@@ -67,3 +67,9 @@ description: Найти причину воспроизводимой ошибк
 [NAS MCP](mcp/nas/README.md) запускается на NAS в Docker и предоставляет
 ограниченные операции Radarr. Подключение клиентов описывается отдельно
 в `harnesses/`. Секреты и персональные настройки хранятся вне библиотеки.
+
+## portkit
+
+[portkit](portkit/README.md) — переносимый набор агентов, скиллов и команд
+для программы native-порта Heroes III Ultimate (recovery, verification,
+C++/ABI, milestone-процесс).
